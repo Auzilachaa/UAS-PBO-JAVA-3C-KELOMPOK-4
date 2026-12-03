@@ -4,4 +4,7 @@
 
 - **Nama:** Putri Aulia
 - **GitHub:** putriauliaaaaa2007-ui
-- **Kontribusi:** Dokumentasi dan penambahan informasi anggota kelompok pada README.
+- **Kontribusi:**
+  1. Membantu pengembangan dan penulisan kode program Java.
+  2. Berpartisipasi dalam penyusunan laporan proyek.
+  3. Membantu dokumentasi dan pengelolaan informasi proyek.
