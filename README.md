@@ -38,10 +38,10 @@ GYMAPP merupakan aplikasi bertema Sistem Informasi Manajemen GYM yang dikembangk
 - **NIM:** 2510631250006
 - **GitHub:** [@rachmawatisatyalestari](https://github.com/rachmawatisatyalestari)
 - **Kontribusi:**
-  1. Membuat file kode program.
-  2. Mengisi kode sesuai tugas yang diberikan.
-  3. Mengunggah hasil coding ke GitHub.
-  4. Mengajukan Pull Request.
+  1. Membuat file kode program
+  2. Mengisi kode sesuai tugas yang diberikan
+  3. Mengunggah hasil coding ke GitHub
+  4. Mengajukan Pull Request
 
 ## Teknologi dan Kebutuhan Sistem
 
