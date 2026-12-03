@@ -2,6 +2,6 @@
 
 ## Kontributor
 
-- **Nama:** [Nama lengkap kamu]
-- **GitHub:** [Username GitHub kamu]
-- **Kontribusi:** [Bagian tugas yang kamu kerjakan]
+- **Nama:** Putri Aulia
+- **GitHub:** putriauliaaaaa2007-ui
+- **Kontribusi:** Dokumentasi dan penambahan informasi anggota kelompok pada README.
